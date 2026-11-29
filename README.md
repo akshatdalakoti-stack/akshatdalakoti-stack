@@ -67,8 +67,6 @@ graphics, embedded control, and the small tools that make the rest less painful.
 <img height="200" alt="Top languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akshatdalakoti-stack&theme=github_dark">
 <img height="200" alt="Languages I commit in most" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=akshatdalakoti-stack&theme=github_dark">
 
-<img src="https://komarev.com/ghpvc/?username=akshatdalakoti-stack&label=PROFILE+VIEWS&color=ff2d46&style=for-the-badge" alt="Profile views">
-
 </div>
 
 ## Elsewhere
