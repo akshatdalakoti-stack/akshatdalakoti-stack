@@ -1,83 +1,69 @@
-<div align="center">
+<img src="assets/comic/00-title.svg" width="100%" alt="Title page. Hand-lettered 'AKSHAT DALAKOTI' over a burst of speed lines, a small figure sitting on the letters reading a book. Caption: builds things, then takes them apart to see why they worked. Volume 1: a story in three crashes.">
 
-<img src="assets/fan.svg" width="100%" alt="Three fans of double pendulums. Each fan releases ten pendulums a millionth of a radian apart; they draw one line together, then the line frays into a fan of separate curves">
+<p align="center"><sub>
+  <a href="https://github.com/akshatdalakoti-stack/minidb">ch.1 · the torn page</a> &middot;
+  <a href="https://github.com/akshatdalakoti-stack/tenantscaler-k8s">ch.2 · the greedy tenant</a> &middot;
+  <a href="https://github.com/akshatdalakoti-stack/breaksafe">ch.3 · hardened</a> &middot;
+  <a href="https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html">the lab</a>
+</sub></p>
 
-### **`Akshat Dalakoti`**
+<a href="https://github.com/akshatdalakoti-stack/minidb"><img src="assets/comic/01-torn-night.svg" width="100%" alt="Chapter 1, the torn page. 02:14 at night, a figure at a desk by a moonlit window, typing. 'Not again.' The database died again."></a>
 
-***“People who try to outbid destiny end up on pikes.”***
+<a href="https://github.com/akshatdalakoti-stack/minidb"><img src="assets/comic/02-torn-panic.svg" width="100%" alt="A terminal bursts out of speed lines: panic: torn page. Half old bytes, half new."></a>
 
-<sub>— Mousesack, *The Witcher*</sub>
+<a href="https://github.com/akshatdalakoti-stack/minidb"><img src="assets/comic/03-torn-wal.svg" width="100%" alt="The figure writes WAL on a whiteboard: append the change, flush the log, only then touch the page; on a crash, replay it. 'Log first, then act.' So he wrote it all down first: minidb."></a>
 
-<a href="https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/">
-  <img src="https://img.shields.io/badge/▶_run_it_live-05060f?style=for-the-badge&labelColor=ff2d46&color=05060f" alt="Run the live version">
-</a>
+<p align="center"><sub><b><a href="https://github.com/akshatdalakoti-stack/minidb">minidb</a></b> — a database storage engine in Go, standard library only: B+tree index, buffer pool, write-ahead log with ARIES crash recovery, 2PL locking and a small SQL layer.</sub></p>
 
-<sub>
-  the banner is not a video &mdash; it is physics, integrated and baked<br>
-  ten pendulums per fan, a millionth of a radian apart, drawing one line until they do not<br>
-  <a href="https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html#curve">space&#8209;filling curve</a> &middot;
-  <a href="https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html#bolt">lightning</a> &middot;
-  <a href="https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html#slime">slime mold</a> &middot;
-  <a href="https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html#tess">tesseract</a> &middot;
-  <a href="https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html#synth">horizon</a> &middot;
-  <a href="https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html#chaos">chaos fan</a> &middot;
-  <a href="https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html#rd">reaction&#8209;diffusion</a> &middot;
-  <a href="https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html#jam">traffic jam</a>
-</sub>
+<a href="https://github.com/akshatdalakoti-stack/tenantscaler-k8s"><img src="assets/comic/04-tenant-crowd.svg" width="100%" alt="Chapter 2, the greedy tenant. Four GPU replicas packed with blobs stamped A, a long queue of A behind them, and at the very end one small sweating blob stamped B: 'it's been forty seconds.' Tenant A brought 400 requests; tenant B brought one."></a>
 
-</div>
+<a href="https://github.com/akshatdalakoti-stack/tenantscaler-k8s"><img src="assets/comic/05-tenant-shares.svg" width="100%" alt="The figure draws a pie chart of guaranteed shares, A, B and C, on a whiteboard: 'everyone gets a share they can count on.'"></a>
 
----
+<a href="https://github.com/akshatdalakoti-stack/tenantscaler-k8s"><img src="assets/comic/06-tenant-lanes.svg" width="100%" alt="The same replicas split into lanes; the B blob is being served and is happy. Nobody waits behind someone else's crowd: tenantscaler-k8s."></a>
 
-## About
+<p align="center"><sub><b><a href="https://github.com/akshatdalakoti-stack/tenantscaler-k8s">tenantscaler-k8s</a></b> — per-tenant guaranteed shares for a shared LLM replica pool: an autoscaler that decides whose requests get the scarce replicas, coupled to a token-fair gateway. Runs on one PC, in Kubernetes, from one command.</sub></p>
 
-I build things and take them apart to see why they worked. Most of what I enjoy
-sits where clean maths meets something you can actually watch move — simulation,
-graphics, embedded control, and the small tools that make the rest less painful.
+<a href="https://github.com/akshatdalakoti-stack/breaksafe"><img src="assets/comic/07-hard-friday.svg" width="100%" alt="Chapter 3, hardened. Friday, 17:58. The figure proudly types a securityContext with runAsNonRoot and readOnlyRootFilesystem: 'hardened. secure. done.'"></a>
 
-- 🔭 Currently working on — **[minidb](https://github.com/akshatdalakoti-stack/minidb)**, a
-  database storage engine written from scratch in Go on the standard library alone:
-  pager, buffer pool, B-tree indexes, a write-ahead log, and crash recovery.
-- 💬 Ask me about — storage engines, Redis internals, space-filling curves, or coaxing
-  BirdNET onto an ESP32.
-- 🧩 Puzzles — [LeetCode: dalakoti_0019_akshat](https://leetcode.com/u/dalakoti_0019_akshat/)
-- 📫 Reach me at — **akshatdalakoti@gmail.com** ·
-  [LinkedIn](https://www.linkedin.com/in/akshat-dalakoti-82b78137a/)
+<a href="https://github.com/akshatdalakoti-stack/breaksafe"><img src="assets/comic/08-hard-crash.svg" width="100%" alt="The pod cracks apart: CrashLoopBackOff, open /var/cache: read-only file system. It was safe. It was also dead."></a>
 
-## Tech
+<a href="https://github.com/akshatdalakoti-stack/breaksafe"><img src="assets/comic/09-hard-replay.svg" width="100%" alt="A replay tape feeds the same traffic into the before and after versions; the difference at /var/cache is highlighted and fixed with an emptyDir. Replay the same traffic into both, fix what differs: breaksafe."></a>
 
-<p>
-  <img src="https://img.shields.io/badge/Go-05060f?style=flat-square&logo=go&logoColor=ff2d46" alt="Go">
-  <img src="https://img.shields.io/badge/C%2B%2B-05060f?style=flat-square&logo=cplusplus&logoColor=ff6b7d" alt="C++">
-  <img src="https://img.shields.io/badge/Python-05060f?style=flat-square&logo=python&logoColor=ff2d46" alt="Python">
-  <img src="https://img.shields.io/badge/C-05060f?style=flat-square&logo=c&logoColor=ff6b7d" alt="C">
-  <img src="https://img.shields.io/badge/NumPy-05060f?style=flat-square&logo=numpy&logoColor=ff2d46" alt="NumPy">
-  <img src="https://img.shields.io/badge/Jupyter-05060f?style=flat-square&logo=jupyter&logoColor=ff6b7d" alt="Jupyter">
-  <img src="https://img.shields.io/badge/Linux-05060f?style=flat-square&logo=linux&logoColor=ff2d46" alt="Linux">
-  <img src="https://img.shields.io/badge/Git-05060f?style=flat-square&logo=git&logoColor=ff6b7d" alt="Git">
-  <img src="https://img.shields.io/badge/Arduino-05060f?style=flat-square&logo=arduino&logoColor=ff2d46" alt="Arduino">
-</p>
+<p align="center"><sub><b><a href="https://github.com/akshatdalakoti-stack/breaksafe">breaksafe</a></b> — hardens Kubernetes workloads to PSS restricted with a read-only root filesystem, repairs what breaks, and verifies by replaying traffic side by side.</sub></p>
 
-## Stats
-
-<div align="center">
-
-<img height="200" alt="Contributions, public repos, and the last year of activity" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akshatdalakoti-stack&theme=github_dark">
-
-<img height="200" alt="Top languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akshatdalakoti-stack&theme=github_dark">
-<img height="200" alt="Languages I commit in most" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=akshatdalakoti-stack&theme=github_dark">
-
-</div>
-
-## Elsewhere
-
-<p>
-  <a href="https://github.com/akshatdalakoti-stack"><img src="https://img.shields.io/badge/GitHub-05060f?style=for-the-badge&logo=github&logoColor=ff6b7d" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/akshat-dalakoti-82b78137a/"><img src="https://img.shields.io/badge/LinkedIn-05060f?style=for-the-badge&logo=linkedin&logoColor=ff2d46" alt="LinkedIn"></a>
-  <a href="https://leetcode.com/u/dalakoti_0019_akshat/"><img src="https://img.shields.io/badge/LeetCode-05060f?style=for-the-badge&logo=leetcode&logoColor=ff6b7d" alt="LeetCode"></a>
-  <a href="mailto:akshatdalakoti@gmail.com"><img src="https://img.shields.io/badge/Email-05060f?style=for-the-badge&logo=gmail&logoColor=ff2d46" alt="Email"></a>
-</p>
+<img src="assets/comic/10-epilogue.svg" width="100%" alt="Epilogue. 02:14, the next night. The figure is back at the desk with coffee; the monitor lists mini-redis, agentware and smartchunk. A sticky note on the screen reads: People who try to outbid destiny end up on pikes. — Mousesack. To be continued.">
 
 ---
 
-<div align="center"><sub>Built with an unreasonable amount of care for a README.</sub></div>
+### Cast
+
+**Akshat** — writes Go, mostly the layer underneath other software: storage engines,
+schedulers, Kubernetes plumbing. Builds things, then takes them apart to see why they worked.
+
+### Next episodes
+
+- **[mini-redis](https://github.com/akshatdalakoti-stack/mini-redis)** — a small Redis in Go that speaks the real RESP protocol
+- **[agentware](https://github.com/akshatdalakoti-stack/agentware)** — trajectory-aware scheduling for multi-step LLM agents, with reproducible benchmarks
+- **[smartchunk](https://github.com/akshatdalakoti-stack/smartchunk)** — structure-aware Markdown chunking for RAG that never splits code, tables or lists
+- **[echosense](https://github.com/akshatdalakoti-stack/echosense)** — BirdNET on ESP32 nodes, identifying wildlife calls on-device
+- **[reinforcement-learning-agent](https://github.com/akshatdalakoti-stack/reinforcement-learning-agent)** — tabular Q-learning to PPO, seven agents and five controlled experiments
+
+### The lab
+
+Physics and generative scenes, integrated and baked, that you can [run live](https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/):
+[space&#8209;filling curve](https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html#curve) ·
+[lightning](https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html#bolt) ·
+[slime mold](https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html#slime) ·
+[tesseract](https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html#tess) ·
+[horizon](https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html#synth) ·
+[chaos fan](https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html#chaos) ·
+[reaction&#8209;diffusion](https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html#rd) ·
+[traffic jam](https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html#jam)
+
+### Elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/akshat-dalakoti-82b78137a/) ·
+[LeetCode](https://leetcode.com/u/dalakoti_0019_akshat/) ·
+akshatdalakoti@gmail.com
+
+<p align="center"><sub>every panel is hand-built SVG, drawn by <code>tools/gen_comic.py</code></sub></p>
