@@ -1,4 +1,4 @@
-<img src="assets/skies/hero.svg" width="100%" alt="Akshat Dalakoti. Go, storage, scheduling, Kubernetes. A sunset over layered mountains, a ruined watchtower on a far hill, and a still lake. “People who try to outbid destiny end up on pikes.” — Mousesack">
+<img src="assets/aurora/hero.svg" width="100%" alt="Akshat Dalakoti. Go, storage, scheduling, Kubernetes. The northern lights over snowy mountains and a frozen lake, a cabin window lit on the shore. “People who try to outbid destiny end up on pikes.” — Mousesack">
 
 I write Go — mostly the layer underneath other software: storage engines, schedulers, Kubernetes plumbing.
 I build things, then take them apart to see why they worked.
@@ -8,12 +8,12 @@ I build things, then take them apart to see why they worked.
 [Email](mailto:akshatdalakoti@gmail.com) ·
 [The lab](https://akshatdalakoti-stack.github.io/akshatdalakoti-stack/lab.html)
 
-## Four skies
+## Four nights
 
-<a href="https://github.com/akshatdalakoti-stack/minidb"><img src="assets/skies/minidb.svg" width="24%" alt="minidb: a moonlit night; an old tower keeps one window lit. Log first, then act."></a>
-<a href="https://github.com/akshatdalakoti-stack/tenantscaler-k8s"><img src="assets/skies/tenantscaler.svg" width="24%" alt="tenantscaler: dawn, the sun's rays spread out evenly. Fair shares, one pool."></a>
-<a href="https://github.com/akshatdalakoti-stack/breaksafe"><img src="assets/skies/breaksafe.svg" width="24%" alt="breaksafe: a storm, and one beam of light on a keep that is still standing. Hardened, still standing."></a>
-<a href="https://github.com/akshatdalakoti-stack/agentware"><img src="assets/skies/agentware.svg" width="24%" alt="agentware: dusk, a river winding through the valley one bend at a time. Multi-step agents, scheduled."></a>
+<a href="https://github.com/akshatdalakoti-stack/minidb"><img src="assets/aurora/minidb.svg" width="24%" alt="minidb: a cabin keeps its window lit under a green aurora. Log first, then act."></a>
+<a href="https://github.com/akshatdalakoti-stack/tenantscaler-k8s"><img src="assets/aurora/tenantscaler.svg" width="24%" alt="tenantscaler: three equal curtains of light over one shared lake. Fair shares, one pool."></a>
+<a href="https://github.com/akshatdalakoti-stack/breaksafe"><img src="assets/aurora/breaksafe.svg" width="24%" alt="breaksafe: a keep on a crag in falling snow under a violet aurora. Hardened, still standing."></a>
+<a href="https://github.com/akshatdalakoti-stack/agentware"><img src="assets/aurora/agentware.svg" width="24%" alt="agentware: a river winding toward the mountains under a pink aurora, one bend at a time. Multi-step agents, scheduled."></a>
 
 - **[minidb](https://github.com/akshatdalakoti-stack/minidb)** — a database storage engine: B+tree, write-ahead log, crash recovery.
 - **[tenantscaler](https://github.com/akshatdalakoti-stack/tenantscaler-k8s)** — fair shares of one shared LLM pool.
